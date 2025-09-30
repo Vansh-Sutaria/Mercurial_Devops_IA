@@ -1,0 +1,20 @@
+# HG changeset patch
+# User Vansh@LAPTOP-6VIEVJQI
+# Date 1758817564 -19800
+#      Thu Sep 25 21:56:04 2025 +0530
+# Node ID 4ef01035b6e42df0fb970a3514c1d317d1b3211c
+# Parent  e56228b495813f3d2b279023c56b66b1f5a2f066
+Welcome message added
+
+diff -r e56228b49581 -r 4ef01035b6e4 index.html
+--- a/index.html	Thu Sep 25 21:49:33 2025 +0530
++++ b/index.html	Thu Sep 25 21:56:04 2025 +0530
+@@ -24,7 +24,7 @@
+     <section class="hero">
+         <div class="container">
+             <h2>Welcome to My Website</h2>
+-            <!-- <p>Welcome to my website!</p> -->
++            <p>Welcome to my website!</p>
+ 
+             <p>A simple, clean, and responsive website for demo purposes.</p>
+             <a href="contact.html" class="btn">Contact Us</a>
